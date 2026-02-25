@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <radialGradient id="g" cx="36%" cy="28%" r="65%">
+      <stop offset="0%"   stop-color="#e060f0"/>
+      <stop offset="50%"  stop-color="#8820a8"/>
+      <stop offset="100%" stop-color="#2c0838"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes morphshimmer {
+      0%,100% { opacity: 0.38; }
+      50%      { opacity: 0.75; }
+    }
+    .ms { animation: morphshimmer 1.9s ease-in-out infinite; }
+  </style>
+  <ellipse cx="24" cy="46" rx="15" ry="2.5" fill="rgba(0,0,0,0.38)"/>
+  <path d="M 16 5 Q 24 2 32 5 Q 42 10 44 22 Q 44 34 36 42 Q 26 47 16 43 Q 6 38 4 26 Q 3 14 16 5 Z"
+        fill="url(#g)" stroke="#1a0428" stroke-width="1.5"/>
+  <path d="M 20 7 L 40 16" stroke="#b040c8" stroke-width="1" opacity="0.5"/>
+  <path d="M 6 26 Q 14 34 18 44" stroke="#b040c8" stroke-width="1" opacity="0.4"/>
+  <path d="M 22 10 Q 32 22 32 40" fill="none" stroke="#580878" stroke-width="2"
+        stroke-linecap="round" opacity="0.45"/>
+  <!-- magical motes -->
+  <circle cx="34" cy="10" r="1.2" fill="rgba(230,100,255,0.7)"/>
+  <circle cx="38" cy="20" r="0.8" fill="rgba(230,100,255,0.55)"/>
+  <ellipse class="ms" cx="14" cy="13" rx="10" ry="6" fill="rgba(215,140,245,0.45)"
+           transform="rotate(-25,14,13)"/>
+  <circle cx="11" cy="10" r="2.5" fill="rgba(255,255,255,0.8)"/>
+</svg>

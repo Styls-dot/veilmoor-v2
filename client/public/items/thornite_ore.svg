@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <radialGradient id="g" cx="36%" cy="30%" r="65%">
+      <stop offset="0%"   stop-color="#50c868"/>
+      <stop offset="55%"  stop-color="#187038"/>
+      <stop offset="100%" stop-color="#052515"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes thornglow {
+      0%,100% { opacity: 0.32; }
+      50%      { opacity: 0.68; }
+    }
+    .tg { animation: thornglow 2.2s ease-in-out infinite; }
+  </style>
+  <ellipse cx="26" cy="46" rx="15" ry="2.5" fill="rgba(0,0,0,0.38)"/>
+  <path d="M 14 5 L 30 4 L 42 12 L 44 28 L 38 42 L 22 45 L 10 40 L 4 26 L 6 12 Z"
+        fill="url(#g)" stroke="#031510" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="30" y1="4"  x2="44" y2="28" stroke="#206830" stroke-width="1" opacity="0.45"/>
+  <line x1="6"  y1="12" x2="22" y2="45" stroke="#206830" stroke-width="1" opacity="0.35"/>
+  <path d="M 20 10 Q 30 22 36 40" fill="none" stroke="#0e4820" stroke-width="2"
+        stroke-linecap="round" opacity="0.5"/>
+  <!-- thorn spikes -->
+  <path d="M 38 9 L 44 5 L 42 12" fill="#052515" stroke="#031510" stroke-width="0.8"
+        stroke-linejoin="round"/>
+  <path d="M 42 22 L 47 20 L 44 27" fill="#052515" stroke="#031510" stroke-width="0.8"
+        stroke-linejoin="round"/>
+  <ellipse class="tg" cx="15" cy="13" rx="9" ry="6" fill="rgba(130,240,160,0.35)"
+           transform="rotate(-25,15,13)"/>
+  <circle cx="12" cy="10" r="2.5" fill="rgba(255,255,255,0.68)"/>
+</svg>

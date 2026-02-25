@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <radialGradient id="g" cx="40%" cy="32%" r="65%">
+      <stop offset="0%"   stop-color="#fff8a0"/>
+      <stop offset="50%"  stop-color="#e8b020"/>
+      <stop offset="100%" stop-color="#804000"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#ffd040" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffd040" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes crystalpulse {
+      0%,100% { opacity: 0.5;  transform: scale(0.95); }
+      50%      { opacity: 1;   transform: scale(1.08); }
+    }
+    @keyframes crystalspin {
+      0%,100% { opacity: 0.6; }
+      33%      { opacity: 1;   }
+      66%      { opacity: 0.4; }
+    }
+    .cp  { animation: crystalpulse 1.6s ease-in-out infinite;
+           transform-origin: 24px 24px; }
+    .cs1 { animation: crystalspin 2s   ease-in-out infinite; }
+    .cs2 { animation: crystalspin 2s   ease-in-out infinite 0.65s; }
+    .cs3 { animation: crystalspin 2s   ease-in-out infinite 1.3s; }
+  </style>
+  <!-- outer aura -->
+  <ellipse class="cp" cx="24" cy="24" rx="20" ry="20" fill="url(#aura)"/>
+  <ellipse cx="25" cy="45" rx="12" ry="2" fill="rgba(0,0,0,0.22)"/>
+  <!-- gem body: hexagonal crystal -->
+  <path d="M 24 3 L 40 14 L 40 34 L 24 45 L 8 34 L 8 14 Z"
+        fill="url(#g)" stroke="#5c3400" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- facet - top cap -->
+  <path d="M 24 3 L 8 14 L 24 19 L 40 14 Z"
+        fill="rgba(255,248,180,0.18)" stroke="rgba(255,220,80,0.45)" stroke-width="0.6"
+        stroke-linejoin="round"/>
+  <!-- facet - left -->
+  <path d="M 8 14 L 24 19 L 8 34" fill="none" stroke="rgba(255,200,60,0.3)" stroke-width="0.6"/>
+  <!-- facet - right -->
+  <path d="M 40 14 L 24 19 L 40 34" fill="none" stroke="rgba(255,200,60,0.3)" stroke-width="0.6"/>
+  <!-- center vertical -->
+  <line x1="24" y1="3" x2="24" y2="45" stroke="rgba(255,230,80,0.18)" stroke-width="0.6"/>
+  <!-- sparkles -->
+  <circle class="cs1" cx="8"  cy="8"  r="1.5" fill="rgba(255,240,100,0.9)"/>
+  <circle class="cs2" cx="40" cy="6"  r="1.2" fill="rgba(255,240,100,0.85)"/>
+  <circle class="cs3" cx="43" cy="32" r="1"   fill="rgba(255,240,100,0.75)"/>
+  <!-- highlight -->
+  <path d="M 12 16 L 20 10" stroke="rgba(255,255,255,0.75)" stroke-width="1.8"
+        stroke-linecap="round"/>
+  <circle cx="15" cy="13" r="2.2" fill="rgba(255,255,255,0.85)"/>
+</svg>

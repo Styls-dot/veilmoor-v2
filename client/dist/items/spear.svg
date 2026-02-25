@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="head" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%"   stop-color="#dce8f0"/>
+      <stop offset="40%"  stop-color="#90a8c0"/>
+      <stop offset="100%" stop-color="#3a5870"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%"   stop-color="#5a3010"/>
+      <stop offset="50%"  stop-color="#8a5020"/>
+      <stop offset="100%" stop-color="#5a3010"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="26" cy="46" rx="8" ry="2" fill="rgba(0,0,0,0.25)"/>
+  <!-- shaft — long and thin -->
+  <rect x="22.5" y="16" width="3" height="30" rx="1.5"
+        fill="url(#shaft)" stroke="#3a1e08" stroke-width="0.7"/>
+  <!-- shaft grain lines -->
+  <line x1="23.5" y1="18" x2="23.5" y2="44" stroke="rgba(0,0,0,0.2)" stroke-width="0.5"/>
+  <!-- spearhead — leaf shape -->
+  <path d="M 24 2 L 28 14 L 24 18 L 20 14 Z"
+        fill="url(#head)" stroke="#2a3e50" stroke-width="1" stroke-linejoin="round"/>
+  <!-- socket ring -->
+  <rect x="21" y="15" width="6" height="3" rx="1"
+        fill="#607888" stroke="#3a5060" stroke-width="0.7"/>
+  <!-- head highlight -->
+  <line x1="24" y1="3" x2="21.5" y2="13" stroke="rgba(255,255,255,0.55)" stroke-width="0.8"/>
+  <!-- butt cap -->
+  <ellipse cx="24" cy="46" rx="3" ry="1.8"
+           fill="#484028" stroke="#302818" stroke-width="0.7"/>
+  <!-- tip shine -->
+  <circle cx="23" cy="4" r="1.2" fill="rgba(255,255,255,0.68)"/>
+</svg>

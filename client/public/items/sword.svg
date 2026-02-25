@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="blade" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%"   stop-color="#eef2f6"/>
+      <stop offset="40%"  stop-color="#b0c0d0"/>
+      <stop offset="100%" stop-color="#486080"/>
+    </linearGradient>
+    <linearGradient id="guard" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%"   stop-color="#906020"/>
+      <stop offset="50%"  stop-color="#deb040"/>
+      <stop offset="100%" stop-color="#906020"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="26" cy="46" rx="10" ry="2" fill="rgba(0,0,0,0.28)"/>
+  <!-- blade — wider and longer than dagger -->
+  <path d="M 24 3 L 27 30 L 24 34 L 21 30 Z"
+        fill="url(#blade)" stroke="#384858" stroke-width="1" stroke-linejoin="round"/>
+  <!-- fuller (central groove) -->
+  <line x1="24" y1="4" x2="24" y2="28" stroke="rgba(100,140,180,0.4)" stroke-width="1.2"/>
+  <!-- edge highlight -->
+  <line x1="24" y1="4" x2="21.5" y2="29" stroke="rgba(255,255,255,0.5)" stroke-width="0.7"/>
+  <!-- crossguard — wider -->
+  <path d="M 11 31 Q 24 28 37 31 Q 24 34 11 31 Z"
+        fill="url(#guard)" stroke="#705010" stroke-width="1"/>
+  <!-- grip with wrap lines -->
+  <rect x="21" y="34" width="6" height="9" rx="2"
+        fill="#2e1a06" stroke="#1e1204" stroke-width="0.8"/>
+  <line x1="21" y1="37" x2="27" y2="37" stroke="#4a2a10" stroke-width="0.6" opacity="0.7"/>
+  <line x1="21" y1="39" x2="27" y2="39" stroke="#4a2a10" stroke-width="0.6" opacity="0.7"/>
+  <line x1="21" y1="41" x2="27" y2="41" stroke="#4a2a10" stroke-width="0.6" opacity="0.7"/>
+  <!-- pommel -->
+  <ellipse cx="24" cy="44" rx="4.5" ry="3"
+           fill="#c89828" stroke="#906010" stroke-width="0.8"/>
+  <circle cx="24" cy="44" r="1.5" fill="#ffe060" opacity="0.6"/>
+  <!-- tip shine -->
+  <circle cx="23" cy="5" r="1.4" fill="rgba(255,255,255,0.72)"/>
+</svg>

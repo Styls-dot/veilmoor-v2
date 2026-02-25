@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="blade" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%"   stop-color="#e8ecf0"/>
+      <stop offset="45%"  stop-color="#a8b8c8"/>
+      <stop offset="100%" stop-color="#506070"/>
+    </linearGradient>
+    <linearGradient id="guard" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%"   stop-color="#8a6820"/>
+      <stop offset="50%"  stop-color="#d4a830"/>
+      <stop offset="100%" stop-color="#8a6820"/>
+    </linearGradient>
+  </defs>
+  <!-- shadow -->
+  <ellipse cx="26" cy="45" rx="10" ry="2" fill="rgba(0,0,0,0.28)"/>
+  <!-- blade -->
+  <path d="M 24 4 L 28 36 L 24 40 L 20 36 Z"
+        fill="url(#blade)" stroke="#3a4a58" stroke-width="1" stroke-linejoin="round"/>
+  <!-- blade edge highlight -->
+  <line x1="24" y1="5" x2="21" y2="35" stroke="rgba(255,255,255,0.55)" stroke-width="0.8"/>
+  <!-- crossguard -->
+  <rect x="14" y="33" width="20" height="5" rx="2"
+        fill="url(#guard)" stroke="#6a5010" stroke-width="1"/>
+  <!-- grip -->
+  <rect x="21" y="38" width="6" height="7" rx="1.5"
+        fill="#3a2008" stroke="#2a1604" stroke-width="0.8"/>
+  <!-- pommel -->
+  <ellipse cx="24" cy="46" rx="4" ry="2.5"
+           fill="#c09020" stroke="#8a6010" stroke-width="0.8"/>
+  <!-- tip shine -->
+  <circle cx="23" cy="6" r="1.2" fill="rgba(255,255,255,0.7)"/>
+</svg>
